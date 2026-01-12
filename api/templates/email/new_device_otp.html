@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Naxasp - Device verification</title>
+</head>
+<body>
+  <div style="font-family: sans-serif; max-width:600px; margin:0 auto;">
+    <img src="{{ app_icon_path }}" alt="Naxasp" style="width:72px;height:72px;">
+    <h2>New device sign-in attempt</h2>
+    <p>Hello {{ username }},</p>
+    <p>We detected a sign-in attempt from a new device ({{ device_name }}). If this was you, enter the verification code below into the app to complete sign-in.</p>
+    <h3 style="letter-spacing:4px;">{{ code }}</h3>
+    <p>This code expires soon. If you did not try to sign in, please change your password immediately.</p>
+    <hr>
+    <p style="font-size:12px;color:#888">Naxasp • 192.168.100.9</p>
+  </div>
+</body>
+</html>
